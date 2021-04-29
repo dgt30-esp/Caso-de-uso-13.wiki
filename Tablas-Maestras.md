@@ -4,7 +4,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**beaconTypes**
+- URL: {baseUrl}/masterTables/v1/**beaconTypes**
 
 - Devuelve lista de elementos (id, name)
   
@@ -21,7 +21,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**deviceTypes**
+- URL: {baseUrl}/masterTables/v1/**deviceTypes**
 
 - Devuelve lista de elementos (id, name)
   
@@ -38,7 +38,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**vehicleTypes**
+- URL: {baseUrl}/masterTables/v1/**vehicleTypes**
 
 - Devuelve lista de elementos (id, name)
   
@@ -55,7 +55,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**informationQualities**
+- URL: {baseUrl}/masterTables/v1/**informationQualities**
 
 - Devuelve lista de elementos (id, name)
   
@@ -78,7 +78,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/v1/**changeTables**
+- URL: {baseUrl}/masterTables/v1/**changeTables**
 
 - Devuelve lista de elementos (id, name, changedTimestamp)
   
