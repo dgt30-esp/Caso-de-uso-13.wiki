@@ -18,7 +18,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
       "lonEnd": 40.36586,
       "latEnd": 40.36586,
       "informationQualityId": 1,
-      "deviceTypeId": 1,
+      "deviceTypeId": 1,
       "speed": 120
   }
   ```

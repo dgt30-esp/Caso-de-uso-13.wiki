@@ -29,7 +29,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   [
       {
           "id": 1,
-          "name": "Baliza"
+          "name": "Baliza"
       }
   ]
   ```
@@ -46,7 +46,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   [
       {
           "id": 1,
-          "name": "Car"
+          "name": "Car"
       }
   ]
   ```
