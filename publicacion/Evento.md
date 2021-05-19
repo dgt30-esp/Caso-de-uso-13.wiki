@@ -8,7 +8,6 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   ```json
   {
-      "companyId": "v2client.acme.com",
       "actionId": "CLI_235",
       "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
       "beaconTypeId": 1,
@@ -24,8 +23,6 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   ```
   
   **\* = Campo requerido**
-  
-  - companyId * (texto): CN del certificado
   
   - actionId * (texto): Identificador único del evento
   
