@@ -1,5 +1,13 @@
 El **caso de uso 13** está dedicado a la información relativa a la protección en tiempo real de ciclistas que circulan por la red de carreteras.
 
+Dentro de la plataforma DGT 3.0 se implementa:
+
+- Una interfaz que permite el envío por parte de los suministradores de la información en tiempo real de sus usuarios que se encuentran montando en bicicleta por carreteras nacionales
+
+- Publicación de la información validada a través de la interfaz de bandeja de salida para que cualquier tercero autorizado por DGT pueda consumir la ubicación en tiempo real de los ciclistas para informar a los usuarios de sus aplicaciones / vehículos
+
+- La implementación de una lógica de validación de la información recibida para evitar problemas derivados de la inexactitud del GPS de los dispositivos a la hora de enviar su posición y recepción incorrecta de los datos
+
 Todas las peticiones que se realicen a la API deben ser enviadas a la
 siguiente URL (URL base):
 
