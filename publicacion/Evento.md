@@ -36,9 +36,9 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - latStart * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
-  - lonEnd (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+  - lonEnd * (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
-  - latEnd (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+  - latEnd * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
   - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
