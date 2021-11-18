@@ -53,6 +53,8 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 ```json
 {
+ "actionId": "CLI_235",
+ "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
  "beaconTypeId": 1,
  "timestamp": "2021-06-02T14:40:20.347Z",
  "deviceTypeId": 2,
@@ -67,6 +69,10 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
  "latEnd": 41.594408
 }
 ```
+
+- actionId * (texto): Identificador único del evento
+
+- beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
 
 - beaconTypeId (número entero): identificador del tipo de baliza. 1 = Group, 2 = Individual
 
