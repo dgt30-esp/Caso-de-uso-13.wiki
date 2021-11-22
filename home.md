@@ -70,9 +70,9 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 }
 ```
 
-- actionId * (texto): Identificador único del evento
+- actionId (texto): Identificador único del evento
 
-- beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
+- beaconId (texto): identificador único de la baliza (por ejemplo, la MAC)
 
 - beaconTypeId (número entero): identificador del tipo de baliza. 1 = Group, 2 = Individual
 
