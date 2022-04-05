@@ -143,7 +143,7 @@ Estos errores tendrán tres categorías principales:
   | 9    | Required request body is missing                                    |
   | 10   | Event is marked as expired by timestamp                             |
   | 11   | Missing request header                                              |
-  | 12   | Access denied role                                                  |
+  | 12   | Permission denied. Role assigned to user missing                    |
 
 En el caso de obtener un *error 3 - Missing required property* la respuesta obtenida tendrá un valor en el *message* que nos indicará los campos que faltan por enviar:
 
