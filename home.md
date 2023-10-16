@@ -76,7 +76,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - beaconTypeId (número entero): identificador del tipo de baliza. 1 = Group, 2 = Individual
 
-- timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 30 segundos de antiguedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
+- timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 15 segundos de antigüedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
 
 - deviceTypeId (número entero): identificador del tipo de dispositivo desde el que se envía la información. 1 = Baliza, 2 = App
 
@@ -94,9 +94,9 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 
 - latStart (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
 
-- lonEnd (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+- lonEnd (número decimal): longitud de coordenadas de tipo WGS 84 donde finaliza el evento
 
-- latEnd (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+- latEnd (número decimal): latitud de coordenadas de tipo WGS 84 donde finaliza el evento
 
 Ver más información y un ejemplo de conexión [aquí](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT).
 
