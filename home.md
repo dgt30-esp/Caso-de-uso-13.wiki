@@ -68,7 +68,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 ~~Ver más información y un ejemplo de conexión~~ [~~aquí~~](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT)~~.~~
 
-**~~Nota: ~~**_~~La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo.~~_
+_~~Nota~~_~~: _La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo._~~
 
 ## Errores
 
