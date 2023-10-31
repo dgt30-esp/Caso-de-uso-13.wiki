@@ -42,7 +42,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   ]
   ```
 
-#### Tipos de Vehículo
+#### Tipos de Evento
 
 - Method: GET
 
