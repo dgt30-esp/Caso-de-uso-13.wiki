@@ -10,7 +10,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   {
       "actionId": "CLI_235",
       "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
-      "beaconTypeId": 1,
+      "beaconTypeId": 2,
       "timestamp": "2021-03-15T13:34:00.000Z",
       "lonStart": -3.45368,
       "latStart": -3.45368,
@@ -18,7 +18,8 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
       "latEnd": 40.36586,
       "hdop": 1,
       "deviceTypeId": 1,
-      "speed": 120
+      "speed": 120,
+      "eventTypeId": 2
   }
   ```
   
@@ -28,7 +29,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - beaconId * (texto): identificador único de la baliza (por ejemplo, la MAC)
   
-  - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes. 1 = Group, 2 = Individual
+  - beaconTypeId * (número entero): identificador del tipo de baliza. Posibles valores en /beaconTypes. 1 = Individual, 2 = Group
   
   - timestamp * (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 15 segundos de antigüedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
   
@@ -36,9 +37,9 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
   
   - latStart * (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
   
-  - lonEnd * (número decimal): longitud de coordenadas de tipo WGS 84 donde finaliza el evento
+  - lonEnd (número decimal): longitud de coordenadas de tipo WGS 84 donde finaliza el evento
   
-  - latEnd * (número decimal): latitud de coordenadas de tipo WGS 84 donde finaliza el evento
+  - latEnd (número decimal): latitud de coordenadas de tipo WGS 84 donde finaliza el evento
   
   - hdop * (número entero): valor DOP para determinar la calidad de la información del GPS. Más información [aquí](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
@@ -57,3 +58,5 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 - La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
 
 - Se requiere una antigüedad máxima de 15 segundos con respecto a la hora UTC
+
+- Si el beaconTypeId es de tipo 2 = Group, los campos lonEnd y latEnd son requeridos
