@@ -46,23 +46,19 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**vehicleTypes**
+- URL: {baseUrl}/masterTables/v1/**eventTypes**
 
 - Devuelve lista de elementos (id, name)
   
   ```json
   [
       {
-          "id": 1,
-          "name": "Car"
-      },
-      {
           "id": 2,
-          "name": "Motorbike"
+          "name": "Activado"
       },
       {
           "id": 3,
-          "name": "Bicycle"
+          "name": "Apagado"
       }
   ]
   ```
