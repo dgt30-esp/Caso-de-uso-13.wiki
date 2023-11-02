@@ -10,11 +10,13 @@ La plataforma cuenta con dos funcionalidades diferenciadas para la **publicació
 
 Tanto la funcionalidad de publicación como de suscripción requieren de certificados de acceso distintos que deben ser solicitados y suministrados por DGT 3.0. Estos certificados, de no haber sido solicitados ya, se deberán solicitar a [_soporte@cmobility30.es_](mailto:soporte@cmobility30.es).
 
+**Todo lo relacionado con MQTT está deshabilitado temporalmente.**
+
 A continuación se muestran las URLs con las que se accede a cada funcionalidad:
 | Modo | URL | Descripción |
 |------|-----|-------------|
 | Publicación | <https://pre.cmobility30.es/use-case-13> | Endpoint del entorno de integración de clientes para la publicación |
-| Suscripción | <mqtt://mqtt.pre.cmobility30.es:8883> | Endpoint del entorno de integración para la suscripción |
+| ~~Suscripción~~ | ~~<mqtt://mqtt.pre.cmobility30.es:8883>~~ | ~~Endpoint del entorno de integración para la suscripción~~ |
 
 A continuación se describen las dos funcionalidades.
 
