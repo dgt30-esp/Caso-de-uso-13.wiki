@@ -77,6 +77,11 @@ _~~Nota~~_~~: _La información que se está publicando en el entorno de desarrol
 Como se ha indicado anteriormente, todas las respuestas HTTP que no sean **200 – OK**, se pueden considerar **inválidas**. El formato de la respuesta de error es como el siguiente ejemplo:
 
 ```json
+{
+    "status": 401,
+    "code": 1,
+    "message": "User not found or valid"
+}
 ```
 
 \*Esto no aplica para el **Caso de Uso 9 - Grúas**. La información relativa a los errores en ese caso se puede encontrar aquí.
