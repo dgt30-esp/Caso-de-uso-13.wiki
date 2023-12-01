@@ -60,3 +60,7 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 - Se requiere una antigüedad máxima de 15 segundos con respecto a la hora UTC
 
 - Si el beaconTypeId es de tipo 2 = Group, los campos lonEnd y latEnd son requeridos
+
+- Se establece a continuación el orden y cantidad de los mensajes:
+  1. Eventos de tipo **Activado**, tantos mensajes como dure la actividad.
+  2. Eventos de tipo **Apagado**, un único mensaje.
