@@ -57,7 +57,7 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 
 - La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
 
-- Se requiere una antigüedad máxima de 15 segundos con respecto a la hora UTC
+- Se requiere una antigüedad máxima de 15 segundos con respecto a la hora UTC, y que no sean eventos a con timestamp futuro.
 
 - Si el beaconTypeId es de tipo 2 = Group, los campos lonEnd y latEnd son requeridos
 
