@@ -26,15 +26,15 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Los detalles generales para realizar una petición:
 
-> [General · (cmobility30.es)](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+> [General · (cmobility30.es)](https://github.com/dgt30-esp/General/wiki)
 
 - Los detalles de las tablas maestras y datos que pueden componer el evento:
 
-> [Tablas Maestras](publicacion/Tablas-Maestras)
+> [Tablas Maestras](https://github.com/dgt30-esp/Caso-de-uso-13/wiki/Tablas-Maestras)
 
 - Información relativa al evento que se debe enviar:
 
-> [Evento](publicacion/Evento)
+> [Evento](https://github.com/dgt30-esp/Caso-de-uso-12/wiki/Evento)
 
 ## ~~Suscripción~~
 
@@ -86,7 +86,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 - ~~lonEnd (número decimal): longitud de coordenadas de tipo WGS 84 donde finaliza el evento~~
 - ~~latEnd (número decimal): latitud de coordenadas de tipo WGS 84 donde finaliza el evento~~
 
-~~Ver más información y un ejemplo de conexión~~ [~~aquí~~](https://gitlab.devops.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT)~~.~~
+~~Ver más información y un ejemplo de conexión~~ [~~aquí~~](https://github.com/dgt30-esp/General/wiki/MQTT)~~.~~
 
 _~~Nota~~_~~: _La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo._~~
 
