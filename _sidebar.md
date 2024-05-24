@@ -2,10 +2,10 @@
 
 **Publicación**
 
-- [Tablas Maestras](publicacion/Tablas-Maestras)
+- [Tablas Maestras](https://github.com/dgt30-esp/Caso-de-uso-13/wiki/Tablas-Maestras)
 
-- [Evento](publicacion/Evento)
+- [Evento](https://github.com/dgt30-esp/Caso-de-uso-13/wiki/Evento)
 
 **Suscripción**
 
-- [MQTT](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/MQTT)
+- [MQTT](https://github.com/dgt30-esp/General/wiki/MQTT)
