@@ -10,7 +10,6 @@ La plataforma cuenta con dos funcionalidades diferenciadas para la **publicació
 
 Tanto la funcionalidad de publicación como de suscripción requieren de certificados de acceso distintos que deben ser solicitados y suministrados por DGT 3.0. Estos certificados, de no haber sido solicitados ya, se deberán solicitar a [_soporte@cmobility30.es_](mailto:soporte@cmobility30.es).
 
-**Todo lo relacionado con MQTT está deshabilitado temporalmente.**
 
 A continuación se muestran las URLs con las que se accede a cada funcionalidad:
 | Modo | URL | Descripción |
@@ -42,7 +41,7 @@ Este caso de uso también dispone de un servicio de suscripción (recepción) de
 
 **MQTT (MQ Telemetry Transport)** es un protocolo de mensajería que se usa como un método simple y liviano para transferir datos hacia/desde dispositivos de baja potencia.
 
-El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir**: cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.~~
+El protocolo admite un único patrón de mensajería, cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.
 
 La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
 
@@ -70,7 +69,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
 - latEnd (número decimal): latitud de coordenadas de tipo WGS 84 donde finaliza el evento
 - eventTypeId (número entero): identificador del tipo de evento
 
-~~Ver más información y un ejemplo de conexión~~ [~~aquí~~](https://github.com/dgt30-esp/General/wiki/MQTT)~~.~~
+Ver más información y un ejemplo de conexión [aquí](https://github.com/dgt30-esp/General/wiki/MQTT).
 
 ## Errores
 
