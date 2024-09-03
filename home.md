@@ -16,7 +16,7 @@ A continuación se muestran las URLs con las que se accede a cada funcionalidad:
 | Modo | URL | Descripción |
 |------|-----|-------------|
 | Publicación | <https://pre.cmobility30.es/use-case-13> | Endpoint del entorno de integración de clientes para la publicación |
-| ~~Suscripción~~ | ~~<mqtt://mqtt.pre.cmobility30.es:8883>~~ | ~~Endpoint del entorno de integración para la suscripción~~ |
+| Suscripción | <mqtt://preproduction.cmobility30.es:8883> | Endpoint del entorno de integración para la suscripción |
 
 A continuación se describen las dos funcionalidades.
 
@@ -36,59 +36,41 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 > [Evento](https://github.com/dgt30-esp/Caso-de-uso-12/wiki/Evento)
 
-## ~~Suscripción~~
+## Suscripción
 
-~~Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:~~
+Este caso de uso también dispone de un servicio de suscripción (recepción) de datos por parte de las empresas que así lo deseen mediante el protocolo MQTT. A continuación se pueden encontrar los detalles de esta:
 
-**~~MQTT (MQ Telemetry Transport)~~** ~~es un protocolo de mensajería que se usa como un método simple y liviano para transferir datos hacia/desde dispositivos de baja potencia.~~
+**MQTT (MQ Telemetry Transport)** es un protocolo de mensajería que se usa como un método simple y liviano para transferir datos hacia/desde dispositivos de baja potencia.
 
-~~El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir**: cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.~~
+El protocolo admite un único patrón de mensajería, el patrón **Publicar-Suscribir**: cada mensaje es publicado en un tópico al que se debe suscribir para recibir la información.~~
 
-~~La suscripción al servicio de este caso de uso deberá ser mediante el tópico:~~
+La suscripción al servicio de este caso de uso deberá ser mediante el tópico:
 
-> ~~usecase13/events~~
+> out_usecase13_cyclists
 
-~~En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:~~
+En el tópico se publican los eventos en formato JSON. Aquí se puede ver un ejemplo:
 
 ```json
 {
-    "actionId": "CLI_235",
-    "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
-    "beaconTypeId": 2,
+    "actionId": "f6df58ea71de392c9e783d8b1a4a94f34a3403sdcf1dff660fe31ae7e6beaa1e",
     "timestamp": "2021-03-15T13:34:00.000Z",
     "lonStart": -3.45368,
-    "latStart": -3.45368,
+    "latStart": -4.45368,
     "lonEnd": 40.36586,
-    "latEnd": 40.36586,
-    "hdop": 1,
-    "deviceTypeId": 1,
-    "speed": 120,
+    "latEnd": 41.36586,
     "eventTypeId": 2,
-    "provinceId": 40,
-    "road": "A-601",
-    "pk": 64.73,
-    "direction": "UP"
 }
 ```
 
-- ~~actionId (texto): Identificador único del evento~~
-- ~~beaconId (texto): identificador único de la baliza (por ejemplo, la MAC)~~
-- ~~beaconTypeId (número entero): identificador del tipo de baliza. 1 = Individual, 2 = Group~~
-- ~~timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 15 segundos de antigüedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC~~
-- ~~deviceTypeId (número entero): identificador del tipo de dispositivo desde el que se envía la información. 1 = Baliza, 2 = App~~
-- ~~speed (número decimal): velocidad en kilómetros por hora a la que se encuentra el elemento en el momento que envía el evento~~
-- ~~provinceId (número entero): identificador de la provincia donde se genera el evento según el~~ [~~INE~~](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
-- ~~road (número entero): nombre oficial de la carretera donde se genera el evento~~
-- ~~pk (número entero): punto kilométrico donde se genera el evento~~
-- ~~direction (texto): dirección de la carretera donde se genera el evento. UP = Sentido ascendente, DOWN = Sentido descendente, UNKNOWN = Desconocido~~
-- ~~lonStart (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento~~
-- ~~latStart (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento~~
-- ~~lonEnd (número decimal): longitud de coordenadas de tipo WGS 84 donde finaliza el evento~~
-- ~~latEnd (número decimal): latitud de coordenadas de tipo WGS 84 donde finaliza el evento~~
+- actionId (texto): Identificador único del evento
+- timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 15 segundos de antigüedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
+- lonStart (número decimal): longitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+- latStart (número decimal): latitud de coordenadas de tipo WGS 84 donde se ha generado el evento
+- lonEnd (número decimal): longitud de coordenadas de tipo WGS 84 donde finaliza el evento
+- latEnd (número decimal): latitud de coordenadas de tipo WGS 84 donde finaliza el evento
+- eventTypeId (número entero): identificador del tipo de evento
 
 ~~Ver más información y un ejemplo de conexión~~ [~~aquí~~](https://github.com/dgt30-esp/General/wiki/MQTT)~~.~~
-
-_~~Nota~~_~~: _La información que se está publicando en el entorno de desarrollo es una simulación con información no real que va cambiando a lo largo del día, de forma que se pueda probar la interface de consumo._~~
 
 ## Errores
 
