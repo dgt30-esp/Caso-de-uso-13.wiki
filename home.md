@@ -60,6 +60,7 @@ En el tópico se publican los eventos en formato JSON. Aquí se puede ver un eje
     "eventTypeId": 2,
 }
 ```
+Descripción de los campos para el caso de uso de ciclistas a través de la plataforma DGT 3.0.
 
 - actionId (texto): Identificador único del evento
 - timestamp (fecha UTC): fecha y hora en formato UTC del momento en el que el evento se ha generado. Es necesario que sea de un máximo de 15 segundos de antigüedad con respecto a la hora UTC. La fecha debe finalizar con el caracter 'Z' que marca que está en UTC
