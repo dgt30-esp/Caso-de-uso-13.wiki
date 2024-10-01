@@ -33,7 +33,7 @@ Este caso de uso dispone de una API REST para la publicación (envío) de los da
 
 - Información relativa al evento que se debe enviar:
 
-> [Evento](https://github.com/dgt30-esp/Caso-de-uso-12/wiki/Evento)
+> [Evento](https://github.com/dgt30-esp/Caso-de-uso-13/wiki/Evento)
 
 ## Suscripción
 
