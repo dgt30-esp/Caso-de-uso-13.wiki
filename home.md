@@ -10,7 +10,6 @@ La plataforma cuenta con dos funcionalidades diferenciadas para la **publicació
 
 La funcionalidad de publicación requiere de certificados de acceso que deben ser solicitados y suministrados por DGT 3.0. Estos certificados, de no haber sido solicitados ya, se deberán solicitar a [_soporte@cmobility30.es_](mailto:soporte@cmobility30.es).
 
-
 A continuación se muestran las URLs con las que se accede a cada funcionalidad:
 | Modo | URL | Descripción |
 |------|-----|-------------|
